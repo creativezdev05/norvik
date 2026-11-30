@@ -76,19 +76,19 @@ const NavBar = () => {
   return (
     <div
       ref={navContainerRef}
-      className="fixed inset-x-0 top-4 z-50 h-20 rounded-lg border border-white/10 bg-navy transition-all duration-700 sm:inset-x-6"
+      className="fixed inset-x-0 top-0 z-50 h-16 border-b border-white/10 bg-navy transition-all duration-700"
     >
       <header className="absolute top-1/2 w-full -translate-y-1/2">
-        <nav className="flex size-full items-center justify-between p-4">
+        <nav className="site-gutter flex size-full items-center justify-between py-4">
           {/* Logo and Product button */}
           <div className="flex items-center gap-7">
             <a
               href="#hero"
               onClick={(e) => handleNavClick(e, "hero")}
               aria-label="Norvik Studios home"
-              className="flex size-16 cursor-pointer items-center justify-center rounded-full p-2 shadow-lg transition-transform duration-300 hover:scale-105 sm:size-[4.5rem]"
+              className="flex size-12 cursor-pointer items-center justify-center rounded-full py-1.5 pr-1.5 shadow-lg transition-transform duration-300 hover:scale-105 sm:size-14"
             >
-              <img src="/img/logo.webp" alt="Norvik Studios" className="size-12 object-contain sm:size-14" />
+              <img src="/img/logo.webp" alt="Norvik Studios" className="size-9 object-contain sm:size-11" />
             </a>
 
             <Button
@@ -155,7 +155,7 @@ const NavBar = () => {
 
         {/* Mobile Menu Dropdown */}
         {isMobileMenuOpen && (
-          <div className="absolute left-0 top-20 flex w-full flex-col items-center gap-4 rounded-lg border border-white/10 bg-navy/95 p-4 shadow-lg backdrop-blur-md md:hidden">
+          <div className="absolute left-0 top-full flex w-full flex-col items-center gap-4 border-b border-white/10 bg-navy/95 p-4 shadow-lg backdrop-blur-md md:hidden">
             {navItems.map((item, index) => (
               <a
                 key={index}
